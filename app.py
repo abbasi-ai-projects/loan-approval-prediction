@@ -43,7 +43,7 @@ with st.form("loan_form"):
     )
 
     loan_term = st.number_input(
-        "Loan Amount Term (days)", min_value=1, value=360
+        "Loan Amount Term (months)", min_value=1, value=360
     )
 
     credit_history = st.selectbox(
